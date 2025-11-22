@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+<div class="container">
+  <form id="postForm">
+    <button id="modeToggle" class="mode-btn">🌙 Dark Mode</button>
+
+    <input type="text" id="title" placeholder="Post Title" required>
+    <textarea id="content" rows="4" placeholder="Write your post..." required></textarea>
+    <div class="emoji-wrapper">
+      <button type="button" id="emojiToggleBtn">😊</button>
+      <div id="emojiPicker" class="emoji-picker">
+        <span>😀</span><span>😂</span><span>😍</span><span>😎</span><span>😢</span>
+        <span>😡</span><span>❤️</span><span>👍</span><span>🎉</span><span>🙌</span>
+      </div>
+    </div>
+    <input type="file" id="photoInput" accept="image/*" style="display:none">
+    <div class="media-options">
+      <span id="photoBtn"><i class="fas fa-image"></i> Photo</span>
+    </div>
+    <button type="submit">Add Post</button>
+  </form>
+  <div id="postsContainer" class="posts"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
